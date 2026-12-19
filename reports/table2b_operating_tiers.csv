@@ -1,0 +1,4 @@
+Operating Tier,Threshold,Timely_24h_Sens%,Stay_Spec%,PPV%,NPV%,Neg_Hr_Alert%,Median_Lead_h,Lead_IQR_h
+High Precision (~70% Val Sens),0.0295,75.2,65.5,16.0,96.8,13.11,18.0,8.0-24.0
+Balanced (~80% Val Sens),0.0191,87.5,47.1,12.6,97.7,21.62,18.0,8.0-24.0
+High Sensitivity (~90% Val Sens),0.0146,92.0,32.7,10.6,97.9,28.66,18.2,8.8-24.0

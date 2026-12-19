@@ -1,0 +1,12 @@
+Characteristic,"Overall (n=41,362)","ICU-Acquired Sepsis-3 (n=3,314)","Non-Sepsis Controls (n=38,048)"
+"Age at admission, years (median [IQR])",65.0 [53.0 - 76.0],66.0 [55.0 - 77.0],65.0 [53.0 - 76.0]
+"Male sex, n (%)","23,332 (56.4%)","1,913 (57.7%)","21,419 (56.3%)"
+"Admission weight, kg (median [IQR])",78.6 [66.2 - 93.0],80.0 [66.9 - 94.7],78.6 [66.2 - 92.9]
+"Standard ICU care unit, n (%)","36,534 (88.3%)","2,911 (87.8%)","33,623 (88.4%)"
+"ICU length of stay, days (median [IQR])",1.68 [1.02 - 3.03],7.80 [4.00 - 14.16],1.53 [0.98 - 2.65]
+Peak 24h SOFA in ICU (median [IQR]),3.0 [1.0 - 5.0],7.0 [5.0 - 9.0],3.0 [1.0 - 5.0]
+"Mechanical ventilation in ICU, n (%)","16,711 (40.4%)","2,585 (78.0%)","14,126 (37.1%)"
+"Vasopressor infusion in ICU, n (%)","9,675 (23.4%)","1,566 (47.3%)","8,109 (21.3%)"
+"CRRT in ICU, n (%)",306 (0.7%),218 (6.6%),88 (0.2%)
+"ICU mortality (approx.), n (%)","1,693 (4.1%)",437 (13.2%),"1,256 (3.3%)"
+"In-hospital mortality, n (%)","2,606 (6.3%)",606 (18.3%),"2,000 (5.3%)"

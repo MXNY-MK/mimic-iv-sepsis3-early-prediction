@@ -1,0 +1,19 @@
+# MIMIC-IV raw & processed clinical data (strictly excluded per PhysioNet DUA)
+data/
+processed/
+mimic_env/
+*.csv
+*.csv.gz
+*.parquet
+
+# Allow non-identifying aggregate summary tables in reports/
+!reports/
+!reports/*.csv
+
+# Python, Jupyter & CatBoost artifacts
+__pycache__/
+catboost_info/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+Thumbs.db
